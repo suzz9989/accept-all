@@ -1,0 +1,760 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f3ee;
+    color: #222222;
+}
+
+#wrapper{
+    width: 90%;
+    margin: 0 auto;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid #cccccc;
+}
+
+.logo{
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.logo a{
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    font-size: 18px
+}
+
+nav a{
+    color: #222222;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #888888;
+}
+
+main{
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero{
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h1{
+    font-size: 56px;
+    margin: 0 0 10px;
+}
+
+
+.hero p{
+    font-size: 24px;
+    color: #777777;
+    margin: 0 0 25px;
+}
+
+.start-button{
+    display: inline-block;
+    background-color: #303030;
+    color: white;
+    padding: 16px 40px;
+    border-radius: 4px;
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.start-button:hover{
+    background-color: #555555;
+    transform: scale(1.03);
+}
+
+.image-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+
+main img{
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.55;
+    object-fit: cover;
+    transition: 0.3s;
+}
+
+main img:hover{
+    opacity: 0.8;
+}
+
+figcaption{
+    margin-top: 10px;
+    text-align: center;
+}
+
+figcaption h2{
+    font-size: 22px;
+    margin: 10px 0 5px;
+}
+
+figcaption p{
+    font-size: 16px;
+    color: #777777;
+    margin: 0;
+}
+
+
+
+/* Basic corrections */
+
+body{
+    margin: 0;
+}
+
+.logo a{
+    color: #222222;
+}
+
+figure{
+    margin: 0;
+}
+
+/* Cookie Banner */
+
+#cookie-overlay{
+    position: fixed;
+    bottom: 20px;
+    left: 3%;
+    width: 94%;
+    z-index: 100;
+}
+
+.cookie-box{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background-color: #faf8f5;
+    border: 1px solid #bbbbbb;
+    border-radius: 12px;
+    padding: 20px 30px;
+}
+
+.cookie-text{
+    flex: 1;
+}
+
+.cookie-text h2{
+    font-size: 24px;
+    margin: 0 0 5px;
+}
+
+.cookie-text p{
+    font-size: 16px;
+    color: #777777;
+    margin: 0;
+}
+
+/* Cookie Buttons */
+
+#accept{
+    padding: 18px 45px;
+    background-color: #222222;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#accept:hover{
+    background-color: #444444;
+}
+
+#preferences{
+    background: none;
+    border: none;
+    color: #555555;
+    font-size: 16px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Surveillance Eye */
+
+.eye{
+    width: 35px;
+    height: 35px;
+    border: 1px solid #222222;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pupil{
+    width: 12px;
+    height: 12px;
+    background-color: #222222;
+    border-radius: 50%;
+    transition: transform 0.1s;
+}
+
+@media (max-width:720px) 
+{
+  header{
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav{
+    gap: 15px;
+    font-size: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .logo{
+    font-size: 26px;
+  }
+
+  .hero h1{
+    font-size: 36px;
+  }
+  .hero p{
+    font-size: 18px;
+  }
+  .image-container{
+    grid-template-columns: 1fr;
+  }
+  .cookie-box{
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+  .cookie-text h2{
+    font-size: 20px;
+  }
+  .cookie-text p{
+    font-size: 14px;
+  }
+  #accept{
+    width: 100%;
+  }
+  main{
+    padding-bottom: 320px;
+  }
+}
+
+/* Page 02 - Explore */
+
+.explore-intro{
+    margin-top: 40px;
+}
+
+.explore-intro h1{
+    font-size: 56px;
+    margin-bottom: 10px;
+}
+
+.explore-intro p{
+    font-size: 20px;
+    color: #777777;
+}
+
+.filters{
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 30px 0;
+}
+
+.filters button{
+    padding: 10px 25px;
+    background: none;
+    border: 1px solid #aaaaaa;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.filters button:hover{
+    background-color: #222222;
+    color: white;
+}
+
+.explore-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.explore-bottom p{
+    color: #777777;
+}
+
+@media(max-width:720px){
+    .explore-intro h1{
+        font-size: 36px;
+    }
+
+    .filters{
+        gap: 10px;
+    }
+}
+
+.filters button.active{
+    background-color: #222222;
+    color: white;
+}
+
+.filters ~ .image-container figure{
+    cursor: pointer;
+}
+
+/* Page 03 - Traces */
+
+.traces-page{
+    text-align: left;
+}
+
+.traces-intro h1{
+    font-size: 56px;
+    margin: 20px 0;
+}
+
+.traces-intro p{
+    color: #777777;
+}
+
+.activity-box{
+    background-color: #eae7e0;
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 4px;
+}
+
+.activity-box h2{
+    font-size: 16px;
+    color: #777777;
+}
+
+.activity-row{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #bbbbbb;
+    padding: 20px 0;
+    gap: 15px;
+}
+
+.activity-row span{
+    color: #777777;
+    font-size: 14px;
+}
+
+@media(max-width:720px){
+    .traces-intro h1{
+        font-size: 36px;
+    }
+
+    .activity-row{
+        flex-wrap: wrap;
+    }
+}
+
+/* Page 04 */
+
+.profile-container{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.profile-card,
+.interest-box{
+    background-color: #eae7e0;
+    padding: 30px;
+    border-radius: 4px;
+}
+
+.profile-card{
+    text-align: center;
+}
+
+.profile-card p{
+    color: #777777;
+}
+
+.avatar{
+    width: 90px;
+    height: 90px;
+    background-color: #bbbbbb;
+    border-radius: 50%;
+    margin: 20px auto;
+}
+
+.interest-box h2{
+    font-size: 16px;
+    color: #777777;
+}
+
+.interest-row{
+    margin: 25px 0;
+}
+
+.interest-label{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+}
+
+.interest-track{
+    height: 12px;
+    background-color: #cccccc;
+}
+
+.interest-fill{
+    height: 100%;
+    background-color: #303030;
+}
+
+@media(max-width:720px){
+    .profile-container{
+        grid-template-columns: 1fr;
+    }
+}
+
+/*Page 05*/
+
+.feed-notice{
+    background-color: #eae7e0;
+    padding: 20px;
+    margin-top: 30px;
+    color: #555555;
+}
+
+#recommended-feed figure{
+    transition: transform 0.3s;
+}
+#recommended-feed figure:hover{
+    transform: scale(1.02);
+}
+
+/*Page 06 */
+
+.prediction-box{
+    background-color: #303030;
+    color: white;
+    padding: 35px;
+    margin-top: 40px;
+    border-radius: 4px;
+}
+
+.prediction-box p{
+    color: #bbbbbb;
+}
+
+.prediction-result{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.prediction-result h2{
+    font-size: 48px;
+    margin: 15px 0;
+}
+
+.prediction-track{
+    height: 12px;
+    background-color: #555555;
+    margin-top: 25px;
+}
+
+.prediction-fill{
+    width: 85%;
+    height: 100%;
+    background-color: #dddddd;
+}
+
+.prediction-buttons{
+    display: flex;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.prediction-buttons button{
+    flex: 1;
+    padding: 18px;
+    border: 1px solid #303030;
+    background: none;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.prediction-buttons button:hover{
+    background-color: #303030;
+    color: white;
+}
+
+.prediction-feedback{
+    color: #777777;
+    margin-top: 32px;
+}
+
+@media(max-width:720px){
+    .prediction-result h2{
+        font-size: 32px;
+    }
+
+    .prediction-bottons{
+        flex-direction: column;
+    }
+}
+
+/*page 07*/
+
+.obedience-box{
+    background-color: #eae7e0;
+    padding: 40px;
+    margin-top: 40px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.obedience-box h2{
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+.obedience-box button{
+    display: block;
+    width: 100%;
+    padding: 20px;
+    margin: 15px 0;
+    font-size: 18px;
+    border: 1px solid #303030;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#personalize{
+    background-color: #303030;
+    color: white;
+}
+
+#decline{
+    background: none;
+    color: #303030;
+}
+
+.obedience-box button:hover{
+    transform: scale(1.02);
+}
+
+#obedience.feedback{
+     color: #777777;
+     margin-top: 30px;
+}
+
+@media(max-width:720px){
+    .obedience-box{
+        padding: 20px;
+    }
+
+    .obedience-box h2{
+        font-size: 22px;
+    }
+}
+
+/*page 08*/
+.dark-page{
+    background-color: #202020;
+    color: #eeeeee;
+}
+
+.dark-page .logo a,
+.dark-page nav a{
+    color: #eeeeee;
+}
+
+.dark-page header{
+    border-color: #555555;
+}
+
+.dark-page .eye{
+    border-color: #e36b60;
+}
+
+.dark-page .pupil{
+    background-color: #e36b60;
+}
+
+.dark-page .traces-intro p,
+.dark-page .explore-bottom p{
+    color: #aaaaaa;
+}
+
+.dark-page .start-button{
+    background-color: #eeeeee;
+    color: #222222;
+}
+
+.escape-options{
+    margin-top: 40px;
+}
+
+.escape-options button{
+    display: block;
+    width: 100%;
+    padding: 25px;
+    margin-bottom: 15px 0;
+    background: none;
+    border: 1px solid #666666;
+    font-size: 20px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+    color: #cccccc;
+}
+
+.escape-options button:hover{
+    border-color: #e36b60;
+    color: #e36b60;
+    transform: translateX(5px);
+}
+
+#escape-feedback{
+    background-color: #302525;
+    color: #e36b60;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/*page 09*/
+
+.escape-game{
+    width: 100%;
+    height: 650px;
+    border: 1px solid #666666;
+    margin-top: 30px;
+}
+
+.game-credit{
+    font-size: 12px;
+    color: #999999;
+}
+
+.game-credit a{
+    color: #999999;
+}
+
+.observation-status{
+    text-align: center;
+    color: #e36b60;
+    letter-spacing: 3px;
+    margin: 40px 0;
+}
+
+@media(max-width:720px){
+    .escape-game{
+        height: 400px;
+    }
+}
+
+/*page 10*/
+
+.final-page{
+    background-color: #101010;
+}
+
+.final-content{
+    text-align: center;
+    padding: 60px;
+}
+
+.final-label{
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #999999;
+}
+
+.final-content h1{
+    font-size: 80px;
+    margin: 40px 0;
+}
+
+.final-content p{
+    color: #999999;
+}
+
+.final-eye{
+    width: 150px;
+    height: 80px;
+    border: 2px solid #e36b60;
+    border-radius: 50%;
+    margin: 40px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.final-pupil{
+    width: 45px;
+    height: 45px;
+    background-color: #e36b60;
+    border-radius: 50%;
+    animation: watching 3s infinite;
+}
+
+@keyframes watching{
+    0%,100%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(0.6);
+    }
+}
+
+.final-content .start-button{
+    margin-top: 40px;
+    padding: 20px 70px;
+}
+
+.final-note{
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+@media(max-width:720px){
+    .final-content h1{
+        font-size: 40px;
+    }
+
+    .final-content{
+        padding: 40px 0;
+    }
+}
